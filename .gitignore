@@ -1,0 +1,7 @@
+node_modules/
+data/
+datarepos/
+datarepos-pendientes/
+.estado/
+rescate-pedidos.ndjson
+*.ndjson.gz

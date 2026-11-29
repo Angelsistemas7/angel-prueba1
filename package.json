@@ -1,0 +1,10 @@
+{
+  "name": "albion-world-escaner",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node scrape.js",
+    "test": "node --test test/rangos.test.mjs test/escaner.test.mjs test/rescate.test.mjs test/archivo-indice.test.mjs"
+  }
+}
